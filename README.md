@@ -31,7 +31,7 @@ Always Learning & Building
 - 🚀 Hands-on experience with AWS, Docker, Jenkins & Terraform
 - 🌱 Currently learning Kubernetes & CI/CD
 - 💼 Open to DevOps & Cloud Opportunities
-- 📍 Andhra Pradesh, India
+- 📍 Chennai, India
 
 ---
 
